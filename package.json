@@ -1,14 +1,19 @@
 {
-  "name": "app",
+  "name": "elysiajs",
   "version": "1.0.50",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
+    "biome": "bunx --bun biome lint --write --unsafe ./src ./test",
     "dev": "bun run --watch src/index.ts"
   },
   "dependencies": {
-    "elysia": "latest"
+    "@elysiajs/eden": "^1.4.1",
+    "@elysiajs/openapi": "^1.4.10",
+    "elysia": "latest",
+    "zod": "^4.1.11"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.2.4",
     "bun-types": "latest"
   },
   "module": "src/index.js"
